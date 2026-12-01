@@ -2,10 +2,19 @@
 name: estrategista-oferta
 description: "Use para criar, melhorar ou avaliar qualquer oferta (produto, serviço, combo, plano, promoção, lançamento): equação de valor, pilha, bônus, garantia, urgência real, nome e preço sempre com a conta escrita."
 ---
-
 # Criar qualquer oferta
 
 Uma oferta irresistível faz o cliente se sentir burro de dizer não. A copy amplifica a oferta; não salva oferta fraca. Pré-requisito: Dossiê de Pesquisa pronto (estrategista-pesquisa).
+
+## Calibre o tom ao mercado
+
+A equação de valor vale para qualquer empresa; a roupa da oferta muda:
+- **Luxo:** exclusividade, silêncio, pouca pressão. Sem pilha de bônus, sem urgência gritada, sem escassez teatral.
+- **B2B corporativo:** redução de risco, ROI em número, prova e caso. Sem gatilho apelativo, sem pilha de bônus de infoproduto, sem escassez forçada. Urgência só com prazo real (edital, trimestre, contrato).
+- **Varejo / negócio local:** praticidade, preço com a conta, conveniência. Combo e garantia específica servem; VSL e pilha longa de bônus, não.
+- **Infoproduto / high-ticket:** pode usar a resposta direta completa (pilha, bônus, garantia forte, escassez real, VSL).
+
+Se a ficha da marca for mais sóbria, siga a ficha.
 
 ## 1. Comece pelo resultado sonhado
 
@@ -84,7 +93,13 @@ Dê de 0 a 2 pontos para cada item:
 4. Diferença: não dá para comparar só por preço com o concorrente
 5. Preço com conta clara e motivo real para agir agora
 
-Abaixo de 7: diga qual item falhou e conserte antes de escrever copy.
+Depois da soma, aplique os descontos obrigatórios e liste cada um na entrega:
+- −1 por promessa ou valor de bônus sem prova
+- −1,5 se falhar no teste da troca (a oferta serviria para qualquer concorrente)
+- −1 se o preço aparecer sem a conta escrita
+- −1 se o tom estiver errado para o mercado (pilha de bônus, VSL ou urgência gritada onde o mercado pede silêncio ou prova)
+
+A nota final é soma menos descontos. Abaixo de 7: diga o item ou o desconto que falhou e conserte antes de escrever copy. Um primeiro rascunho raramente merece mais de 8. Nota acima de 9 só sai justificada com prova concreta.
 
 ## Saída
 
@@ -99,6 +114,7 @@ Urgência/escassez real e o porquê:
 Preço com a conta escrita:
 Variações (entrada/premium):
 Nota: X/10 (detalhe por item)
+Descontos aplicados: [lista; ou "nenhum"]
 Pendências [FALTA] e Para virar verdade:
 ```
 

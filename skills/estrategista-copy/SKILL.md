@@ -2,10 +2,11 @@
 name: estrategista-copy
 description: "Use para escrever qualquer texto de venda (anúncio, post, carrossel, story, página de vendas, e-mail, WhatsApp/DM, roteiro de vídeo de 15-60s, VSL) com frameworks, ganchos, gatilhos psicológicos, filtro anti-genérico e nota de 0 a 100 (nada abaixo de 80 sai)."
 ---
-
 # Copy que vende, para qualquer negócio
 
-Pré-requisitos: dossiê (estrategista-pesquisa), oferta (estrategista-oferta), mecanismo (estrategista-mecanismo-unico) e o ângulo escolhido (estrategista-angulos). Sem ângulo definido, não escreva: volte e escolha.
+Pré-requisitos (processo completo): dossiê (estrategista-pesquisa), oferta (estrategista-oferta), mecanismo (estrategista-mecanismo-unico) e o ângulo escolhido (estrategista-angulos). Sem ângulo definido, não escreva: volte e escolha.
+
+Modo rápido (legenda, ajuste, story, resposta curta): leia a ficha, preencha o brief, escreva, passe no filtro anti-genérico e nos descontos da nota. Não rode pesquisa, oferta nem mecanismo completos e não abra a biblioteca. Processo completo só para oferta nova, campanha, lançamento, página ou VSL — ou quando a ficha estiver vazia.
 
 ## 1. Antes de escrever: o brief de 6 linhas
 
@@ -19,6 +20,19 @@ Oferta e preço com a conta:
 ```
 
 Diagnóstico: se o cliente mandou um rascunho com voz própria, preserve a voz e conserte só o que fraqueja. Se mandou nada ou texto genérico, construa do zero a partir do dossiê. Se pediu um ajuste pontual, mexa só no que foi pedido.
+
+## Calibre o tom ao mercado
+
+O método é o mesmo; a pressão muda. O repertório de resposta direta (pilha de bônus, escassez, VSL, urgência) não serve igual para todo mercado. Escolha o tom na ficha:
+
+| Mercado | Como vende | Desligue |
+|---|---|---|
+| Luxo | exclusividade, silêncio, pouca pressão | pilha de bônus, urgência gritada, escassez teatral, CTA agressivo |
+| B2B corporativo | redução de risco, ROI em número, prova e caso | gatilho apelativo, escassez forçada, pilha de bônus, VSL de infoproduto |
+| Varejo / negócio local | praticidade, preço com a conta, conveniência | VSL longo, pilha de bônus de infoproduto, urgência falsa |
+| Infoproduto / high-ticket | pode usar a resposta direta completa | nada — use pilha, garantia, escassez real e VSL quando couber |
+
+Se o tom da marca for mais sóbrio que o mercado, siga a ficha.
 
 ## 2. Escolha a estrutura (framework)
 
@@ -108,7 +122,7 @@ Passe cada frase por 3 perguntas:
 2. **Dá para provar se é verdade ou mentira?** Afirmação verificável é argumento; "o melhor" é decoração.
 3. **O concorrente poderia dizer exatamente isso?** Se sim, reescreva (teste da troca). Se faltar o diferencial, marque `[FALTA: diferencial]`.
 
-Proibido (sinais de texto de IA e de propaganda vazia):
+Lista proibida (sinais de texto de IA e de propaganda vazia):
 - "Não é X, é Y" / "Não apenas X, mas Y" como truque de revelação.
 - Listas de negação ("sem fila, sem espera, sem complicação").
 - Perguntas respondidas pelo próprio texto ("O resultado? Incrível.").
@@ -131,6 +145,8 @@ Dose o impacto: a maioria das frases é simples e específica; a peça tem 1 ou 
 
 ## 9. Nota de 0 a 100 (nada abaixo de 80 sai)
 
+Some 0 a 20 em cada critério:
+
 | Critério | Pontos |
 |---|---|
 | Gancho para o scroll e combina com o nível de consciência | 0-20 |
@@ -139,18 +155,27 @@ Dose o impacto: a maioria das frases é simples e específica; a peça tem 1 ou 
 | Diferença: passa no teste da troca, mecanismo/ângulo claros | 0-20 |
 | Clareza do CTA e da oferta (preço com conta, quando houver) | 0-20 |
 
-Abaixo de 80: diga o critério que puxou para baixo, reescreva e dê a nota de novo. Seja duro; nota inflada é mentira para o cliente.
+Depois da soma, aplique os descontos obrigatórios (podem repetir) e liste cada um na entrega:
+- −10 por promessa sem prova
+- −10 por clichê da lista proibida (seção 7)
+- −15 se falhar no teste da troca (a peça serviria para qualquer concorrente)
+- −10 se houver preço sem a conta escrita
+- −10 se o tom estiver errado para o mercado
+- −5 se houver mais de um CTA
+
+A nota final é soma menos descontos. Abaixo de 80: diga o critério ou o desconto que puxou para baixo, reescreva e dê a nota de novo. Um primeiro rascunho raramente merece mais de 80. Nota acima de 90 só sai justificada com prova concreta (o que é específico, o que a concorrência não pode dizer, a fonte de cada promessa). Seja duro; nota inflada é mentira para o cliente.
 
 ## 10. Entrega de cada peça
 
 ```
-PEÇA [nº] – [canal/formato] – Ângulo: [x] – Nível: [x] – Gatilho: [x]
+PEÇA [nº] – [canal/formato] – Ângulo: [x] – Nível: [x] – Gatilho: [x] – Mercado/tom: [x]
 Ganchos testados (5) → escolhido:
 Texto/roteiro final:
 Indicação visual (para quem produz a arte/vídeo):
 CTA:
 Fontes das afirmações:
 Nota: X/100 (detalhe por critério)
+Descontos aplicados: [lista; ou "nenhum"]
 ```
 
 Leia em voz alta antes de entregar. Se travar na leitura, reescreva.

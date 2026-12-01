@@ -1,9 +1,9 @@
 # Estrategista & Copywriter — RG
 
-Agente estrategista e copywriter sênior, em português, para qualquer empresa e qualquer mercado. Pesquisa antes, cria a oferta, o mecanismo único, os ângulos e a copy pronta que vende.
+Agente estrategista e copywriter sênior, em português, para qualquer empresa e qualquer mercado. Pesquisa antes, cria a oferta, o mecanismo único, os ângulos e a copy pronta que vende. Calibra o tom ao mercado (luxo, B2B, varejo/local, infoproduto) e tem um modo rápido para tarefa simples.
 
 ## Como ele trabalha
-Pesquisa → Oferta → Mecanismo único → Ângulos → Copy → Fala de venda → Plano do Mês. Quando precisa de fundamento, consulta a biblioteca de livros.
+Escolhe a profundidade: modo rápido (legenda, ajuste, story) ou processo completo. Processo completo: Pesquisa → Oferta → Mecanismo único → Ângulos → Copy → Fala de venda → Plano do Mês. Quando precisa de fundamento, consulta a biblioteca de livros. A nota da copy e da oferta aplica descontos obrigatórios depois da soma.
 
 ## Skills
 | Skill | Para quê |

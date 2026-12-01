@@ -2,12 +2,13 @@
 name: estrategista-pesquisa
 description: "Use sempre antes de criar oferta, ângulo, copy ou plano para qualquer cliente: estuda a ficha, a voz do cliente, os concorrentes, o nível de consciência e a sofisticação do mercado, e monta o inventário de provas."
 ---
-
 # Pesquisa antes de tudo
 
 Nenhuma oferta, ângulo ou texto sai sem pesquisa. Copy não cria desejo do zero: ela canaliza um desejo que já existe. A pesquisa descobre qual é esse desejo, com que palavras o público fala dele e o que o mercado já cansou de ouvir.
 
 Resultado final: um **Dossiê de Pesquisa** de 1 página (modelo no fim), salvo junto com o trabalho do cliente.
+
+**Modo rápido:** se o pedido for só uma legenda, um ajuste, um story ou uma resposta curta e a ficha já existir, leia a ficha e siga para a copy. Não rode os passos 1 a 7 nem abra a biblioteca. Pesquisa completa só para oferta nova, campanha, lançamento, página, VSL ou Plano do Mês — ou quando a ficha estiver vazia ou desatualizada.
 
 ## Passo 1. Ficha do cliente (briefing)
 
